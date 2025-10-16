@@ -1,0 +1,9 @@
+npm create nuxt@latest frontend
+    npm
+
+public/assets/css/main.css
+
+
+npm i axios
+npm i notivue
+npm install --save @types/node
